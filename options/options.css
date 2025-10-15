@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 12px;
+}
+.wrap {
+  max-width: 720px;
+}
+#profilesList .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  border: 1px solid #eee;
+  margin-bottom: 6px;
+  border-radius: 4px;
+}
+.buttons {
+  margin-top: 8px;
+}
+label {
+  display: block;
+  margin-top: 6px;
+}

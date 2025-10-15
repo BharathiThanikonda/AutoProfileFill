@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Profiles - Auto Form Filler</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div style="display: flex; align-items: center; gap: 8px">
+        <img
+          src="../icons/logo.jpg"
+          alt="logo"
+          style="
+            width: 40px;
+            height: 40px;
+            object-fit: cover;
+            border-radius: 6px;
+          "
+        />
+        <h2>AutoProfile Fill — Profiles</h2>
+      </div>
+      <div id="profilesList"></div>
+      <hr />
+      <h3 id="formTitle">Add Profile</h3>
+      <form id="profileForm">
+        <input name="id" type="hidden" />
+        <label>First name<br /><input name="firstName" required /></label>
+        <label>Last name<br /><input name="lastName" required /></label>
+        <label>Email<br /><input name="email" type="email" /></label>
+        <label>Phone<br /><input name="phone" /></label>
+        <label>Country<br /><input name="country" /></label>
+        <label>Address<br /><input name="address" /></label>
+
+        <fieldset id="educationsField">
+          <legend>Education</legend>
+          <div id="educationsList"></div>
+          <button id="addEducation" type="button">Add education</button>
+        </fieldset>
+
+        <fieldset id="experiencesField">
+          <legend>Experience</legend>
+          <div id="experiencesList"></div>
+          <button id="addExperience" type="button">Add experience</button>
+        </fieldset>
+
+        <div class="buttons">
+          <button type="submit">Save</button>
+          <button type="button" id="cancelEdit">Cancel</button>
+        </div>
+      </form>
+    </div>
+    <script src="../src/storage.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

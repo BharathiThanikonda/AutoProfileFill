@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test Form - Auto Form Filler</title>
+    <style>body{font-family:Arial;padding:20px}label{display:block;margin:8px 0}input,textarea{width:320px;padding:6px}</style>
+  </head>
+  <body>
+    <h1>Test Form</h1>
+    <form id="testForm">
+      <label>First name<br/><input id="firstName" name="firstName" placeholder="First" /></label>
+      <label>Last name<br/><input id="lastName" name="lastName" placeholder="Last" /></label>
+      <label>Email<br/><input id="email" name="email" placeholder="you@example.com" /></label>
+      <label>Phone<br/><input id="phone" name="phone" placeholder="(555) 555-5555" /></label>
+      <label>Country<br/><input id="country" name="country" placeholder="Country" /></label>
+      <label>Address<br/><input id="address" name="address" placeholder="123 Main St" /></label>
+      <label>Education (textarea will receive multiple entries)<br/><textarea id="education" name="education" placeholder="School / Degree"></textarea></label>
+      <label>Experience (textarea will receive multiple entries)<br/><textarea id="experience" name="experience" placeholder="Title / Company"></textarea></label>
+      <button type="submit">Submit</button>
+    </form>
+    <script>
+      document.getElementById('testForm').addEventListener('submit', (e) => { e.preventDefault(); alert('Form submitted (not really)'); });
+    </script>
+  </body>
+</html>
